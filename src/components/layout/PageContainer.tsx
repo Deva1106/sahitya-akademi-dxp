@@ -1,0 +1,24 @@
+import { cn } from '@/lib/utils';
+import { HTMLAttributes } from 'react';
+
+interface PageContainerProps extends HTMLAttributes<HTMLDivElement> {
+  children: React.ReactNode;
+}
+
+export function PageContainer({
+  children,
+  className,
+  ...props
+}: PageContainerProps) {
+  return (
+    <div
+      className={cn(
+        'mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8',
+        className,
+      )}
+      {...props}
+    >
+      {children}
+    </div>
+  );
+}
