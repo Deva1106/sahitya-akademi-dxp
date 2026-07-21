@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import { Inter, Playfair_Display, Geist } from 'next/font/google';
 import './globals.css';
 import { cn } from "@/lib/utils";
+import { SkipToContent } from '@/components/layout';
+import { AppProviders } from '@/providers';
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
@@ -27,7 +29,13 @@ export default function RootLayout({
       className={cn(playfair.variable, "font-sans", geist.variable)}
       suppressHydrationWarning
     >
-      <body>{children}</body>
+      <body>
+  <SkipToContent />
+
+  <AppProviders>
+    {children}
+  </AppProviders>
+</body>
     </html>
   );
 }

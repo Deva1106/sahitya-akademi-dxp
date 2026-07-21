@@ -4,3 +4,4 @@ export * from './Grid';
 export * from './Stack';
 export * from './Cluster';
 export * from './SkipToContent';
+export * from './MainContent';
