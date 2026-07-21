@@ -1,3 +1,15 @@
+import { useHero } from "../hooks/useHero";
+
+import { HeroSlide } from "./HeroSlide";
+
 export function HeroCarousel() {
-  return null;
+  const { heroSlides } = useHero();
+
+  if (heroSlides.length === 0) {
+    return null;
+  }
+
+  const activeSlide = heroSlides[0];
+
+  return <HeroSlide slide={activeSlide} />;
 }

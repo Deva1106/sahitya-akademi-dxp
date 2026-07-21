@@ -9,7 +9,11 @@ export interface HeroSlide {
   title: string;
   subtitle: string;
   description: string;
-  image: string;
-  alt: string;
+
+  image: {
+    src: string;
+    alt: string;
+  };
+
   buttons: HeroButton[];
 }
