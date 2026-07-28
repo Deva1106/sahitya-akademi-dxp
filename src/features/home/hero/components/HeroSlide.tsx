@@ -1,25 +1,30 @@
 import { Grid, Stack } from "@/components/layout";
 
-import type { HeroSlide as HeroSlideType } from "../types";
-
 import { HeroContent } from "./HeroContent";
 import { HeroImage } from "./HeroImage";
 import { HeroIndicators } from "./HeroIndicators";
 
+import type { HeroSlide as HeroSlideType } from "../types";
+
 interface HeroSlideProps {
   slide: HeroSlideType;
+  active: number;
+  total: number;
 }
 
 export function HeroSlide({
   slide,
+  active,
+  total,
 }: HeroSlideProps) {
   return (
-    <Stack gap="lg">
+    <Stack gap="xl">
       <Grid
         columns={2}
+        gap="xl"
         className="
           items-center
-          gap-12
+          minh 155
         "
       >
         <HeroContent slide={slide} />
@@ -27,7 +32,10 @@ export function HeroSlide({
         <HeroImage slide={slide} />
       </Grid>
 
-      <HeroIndicators />
+      <HeroIndicators
+        active={active}
+        total={total}
+      />
     </Stack>
   );
 }

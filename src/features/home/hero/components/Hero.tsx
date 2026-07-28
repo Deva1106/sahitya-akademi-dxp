@@ -6,10 +6,14 @@ export function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="bg-background"
+      className="
+        relative
+        overflow-hidden
+        bg-[#F8F4EC]
+      "
     >
       <PageContainer>
-        <Section>
+        <Section className="py-16 lg:py-24">
           <HeroCarousel />
         </Section>
       </PageContainer>

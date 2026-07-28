@@ -6,6 +6,10 @@ import { SkipToContent } from '@/components/layout';
 import { AppProviders } from '@/providers';
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+});
 
 const playfair = Playfair_Display({
   subsets: ['latin'],
@@ -29,7 +33,7 @@ export default function RootLayout({
       className={cn(playfair.variable, "font-sans", geist.variable)}
       suppressHydrationWarning
     >
-      <body>
+      <body className={`${inter.variable} ${playfair.variable}`}>
   <SkipToContent />
 
   <AppProviders>

@@ -1,32 +1,41 @@
 import Image from "next/image";
 
-import type { HeroSlide } from "../types";
+import { cn } from "@/lib/utils";
+
+import type { HeroSlide as HeroSlideType } from "../types";
 
 interface HeroImageProps {
-  slide: HeroSlide;
+  slide: HeroSlideType;
+  className?: string;
 }
 
 export function HeroImage({
   slide,
+  className,
 }: HeroImageProps) {
   return (
     <div
-      className="
-        relative
-        h-[500px]
-        w-full
-        overflow-hidden
-        rounded-2xl
-      "
+      className={cn(
+        "relative mx-auto w-full max-w-2xl",
+        className
+      )}
     >
-      <Image
-        src={slide.image.src}
-        alt={slide.image.alt}
-        fill
-        priority
-        className="object-cover"
-        sizes="(min-width:1024px) 60vw, 100vw"
-      />
+      <div className="relative aspect-4/3 w-full">
+        <Image
+          src={slide.image.src}
+          alt={slide.image.alt}
+          fill
+          priority
+          sizes="(max-width: 768px) 100vw,
+                 (max-width: 1200px) 50vw,
+                 600px"
+          className="
+            object-contain
+            drop-shadow-2xl
+            select-none
+          "
+        />
+      </div>
     </div>
   );
 }

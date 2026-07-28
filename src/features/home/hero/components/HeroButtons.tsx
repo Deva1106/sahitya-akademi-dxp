@@ -1,28 +1,37 @@
 import Link from "next/link";
 
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
-import type { HeroButton } from "../types";
+import type { HeroButton as HeroButtonType } from "../types";
 
 interface HeroButtonsProps {
-  buttons: HeroButton[];
+  buttons: HeroButtonType[];
 }
 
-export function HeroButtons({
-  buttons,
-}: HeroButtonsProps) {
+export function HeroButtons({ buttons }: HeroButtonsProps) {
   return (
-    <div className="flex flex-wrap gap-4">
+    <div
+      className="
+        flex
+        flex-col
+        gap-4
+        sm:flex-row
+        sm:items-center
+      "
+    >
       {buttons.map((button) => (
         <Button
-          key={button.label}
+          key={button.href}
           asChild
-          variant={
-            button.variant === "primary"
-              ? "default"
-              : "outline"
-          }
           size="lg"
+          variant={button.variant}
+          className={cn(
+            "rounded-full px-8 transition-all duration-300",
+            button.variant === "default" 
+            // &&
+            //   "shadow-md hover:shadow-lg"
+          )}
         >
           <Link href={button.href}>
             {button.label}

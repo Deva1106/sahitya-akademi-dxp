@@ -1,57 +1,44 @@
 import { Stack } from "@/components/layout";
-
-import type { HeroSlide } from "../types";
+import { Heading, Text } from "@/components/ui";
 
 import { HeroButtons } from "./HeroButtons";
 
+import { HeroSlide as HeroSlideType } from "../types";
+
 interface HeroContentProps {
-  slide: HeroSlide;
+  slide: HeroSlideType;
 }
 
-export function HeroContent({
-  slide,
-}: HeroContentProps) {
+export function HeroContent({ slide }: HeroContentProps) {
   return (
-    <Stack
-      gap="lg"
-      className="max-w-xl"
-    >
+    <Stack gap="lg" className="max-w-xl">
       <header>
-        <Stack gap="md">
-          <h1
-            id="hero-title"
-            className="
-              font-heading
-              text-5xl
-              font-bold
-              leading-tight
-              text-primary
-            "
+        <Stack gap="sm">
+          <Heading
+            level={1}
+            size="display"
           >
             {slide.title}
-          </h1>
+          </Heading>
 
-          <h2
-            className="
-              text-2xl
-              font-semibold
-              text-foreground
-            "
+          <Text
+            as="p"
+            variant="lead"
+            color="primary"
+            className="font-semibold"
           >
             {slide.subtitle}
-          </h2>
+          </Text>
         </Stack>
       </header>
 
-      <p
-        className="
-          text-lg
-          leading-8
-          text-muted-foreground
-        "
+      <Text
+        variant="body"
+        color="muted"
+        className="max-w-lg"
       >
         {slide.description}
-      </p>
+      </Text>
 
       <HeroButtons buttons={slide.buttons} />
     </Stack>
