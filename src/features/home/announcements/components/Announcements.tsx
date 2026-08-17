@@ -17,39 +17,51 @@ export function Announcements() {
     upcomingEvents,
   } = useAnnouncements();
 
-  return ( <section className="bg-yellow-200 p-20">
-      <h1>Announcements Working</h1>
-    </section>
-    // <Section>
-    //   {/* <PageContainer>
-    //     <Stack gap="xl">
-    //       <SectionHeader
-    //         title="Latest Announcements & Upcoming Events"
-    //         description="Stay informed with the latest notices, literary events and official updates from Sahitya Akademi."
-    //       />
+  return (
+    <Section>
+      <PageContainer>
+        <Stack>
 
-    //       <div
-    //         className="
-    //           grid
-    //           grid-cols-1
-    //           lg:grid-cols-5
-    //           gap-8
-    //         "
-    //       >
-    //         <div className="lg:col-span-3">
-    //           <AnnouncementList
-    //             announcements={announcements}
-    //           />
-    //         </div>
+          <SectionHeader
+            title="Latest Announcements & Upcoming Events"
+            description="Stay informed with the latest notices, literary events and official updates from Sahitya Akademi."
+          />
 
-    //         <div className="lg:col-span-2">
-    //           <EventsPanel
-    //             events={upcomingEvents}
-    //           />
-    //         </div>
-    //       </div>
-    //     </Stack>
-    //   </PageContainer> */}
-    // </Section>
+          <div
+            className="
+              grid
+              grid-cols-1
+              lg:grid-cols-5
+              gap-8
+            "
+          >
+
+            {/* Latest Announcements */}
+            <div className="lg:col-span-3">
+              <h3 className="mb-5 text-xl font-semibold text-foreground">
+                Latest Announcements
+              </h3>
+
+              <AnnouncementList
+                announcements={announcements}
+              />
+            </div>
+
+            {/* Upcoming Events */}
+            <div className="lg:col-span-2">
+              <h3 className="mb-5 text-xl font-semibold text-foreground">
+                Upcoming Events
+              </h3>
+
+              <EventsPanel
+                events={upcomingEvents}
+              />
+            </div>
+
+          </div>
+
+        </Stack>
+      </PageContainer>
+    </Section>
   );
 }

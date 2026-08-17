@@ -25,13 +25,13 @@ export function EventsPanel({
       "
     >
       <Stack gap="lg">
-        <Heading
+        {/* <Heading
           level={2}
           size="h4"
           className="mb-2"
         >
           Upcoming Events
-        </Heading>
+        </Heading> */}
 
         {events.map((event) => (
           <EventCard
