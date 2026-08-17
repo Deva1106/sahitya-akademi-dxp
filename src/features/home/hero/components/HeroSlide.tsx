@@ -24,7 +24,7 @@ export function HeroSlide({
         gap="xl"
         className="
           items-center
-          minh 155
+          min-h-[550px]
         "
       >
         <HeroContent slide={slide} />

@@ -11,5 +11,11 @@ export function HeroCarousel() {
 
   const activeSlide = heroSlides[0];
 
-  return <HeroSlide slide={activeSlide} />;
+  return (
+  <HeroSlide
+    slide={activeSlide}
+    active={0}
+    total={heroSlides.length}
+  />
+);
 }
