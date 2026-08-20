@@ -1,0 +1,143 @@
+import type { Publication } from "../types";
+
+export const publications: Publication[] = [
+  {
+    id: "pub-001",
+    slug: "selected-poems",
+    title: "Selected Poems",
+    subtitle: "A collection of contemporary Indian poetry",
+    author: "Sample Author",
+    language: "Hindi",
+    category: "poetry",
+    publishedYear: 2026,
+    coverImage: {
+      src: "/publications/selected-poems.webp",
+      alt: "Cover of Selected Poems",
+    },
+    isFeatured: true,
+    isNewRelease: true,
+    href: "/publications/selected-poems",
+  },
+
+  {
+    id: "pub-002",
+    slug: "voices-of-india",
+    title: "Voices of India",
+    subtitle: "Literary essays from across India",
+    author: "Sample Author",
+    language: "English",
+    category: "essays",
+    publishedYear: 2025,
+    coverImage: {
+      src: "/publications/voices-of-india.webp",
+      alt: "Cover of Voices of India",
+    },
+    isFeatured: true,
+    href: "/publications/voices-of-india",
+  },
+
+  {
+    id: "pub-003",
+    slug: "new-indian-fiction",
+    title: "New Indian Fiction",
+    subtitle: "Stories from contemporary Indian writers",
+    author: "Sample Author",
+    language: "English",
+    category: "fiction",
+    publishedYear: 2025,
+    coverImage: {
+      src: "/publications/new-indian-fiction.webp",
+      alt: "Cover of New Indian Fiction",
+    },
+    isFeatured: true,
+    isNewRelease: true,
+    href: "/publications/new-indian-fiction",
+  },
+
+  {
+    id: "pub-004",
+    slug: "literary-criticism-today",
+    title: "Literary Criticism Today",
+    subtitle: "Perspectives on Indian literary traditions",
+    author: "Sample Author",
+    language: "Hindi",
+    category: "criticism",
+    publishedYear: 2024,
+    coverImage: {
+      src: "/publications/literary-criticism.webp",
+      alt: "Cover of Literary Criticism Today",
+    },
+    isFeatured: true,
+    href: "/publications/literary-criticism-today",
+  },
+
+  {
+    id: "pub-005",
+    slug: "voices-in-translation",
+    title: "Voices in Translation",
+    subtitle: "Literary works translated across Indian languages",
+    author: "Sample Author",
+    language: "Bengali",
+    category: "translation",
+    publishedYear: 2025,
+    coverImage: {
+      src: "/publications/voices-in-translation.webp",
+      alt: "Cover of Voices in Translation",
+    },
+    isFeatured: true,
+    isAwardWinner: true,
+    href: "/publications/voices-in-translation",
+  },
+
+  {
+    id: "pub-006",
+    slug: "children-and-stories",
+    title: "Children and Stories",
+    subtitle: "Stories introducing young readers to Indian literature",
+    author: "Sample Author",
+    language: "Marathi",
+    category: "children",
+    publishedYear: 2026,
+    coverImage: {
+      src: "/publications/children-and-stories.webp",
+      alt: "Cover of Children and Stories",
+    },
+    isFeatured: true,
+    isNewRelease: true,
+    href: "/publications/children-and-stories",
+  },
+
+  {
+    id: "pub-007",
+    slug: "poems-of-india",
+    title: "Poems of India",
+    subtitle: "Poetry representing diverse Indian voices",
+    author: "Sample Author",
+    language: "Tamil",
+    category: "poetry",
+    publishedYear: 2024,
+    coverImage: {
+      src: "/publications/poems-of-india.webp",
+      alt: "Cover of Poems of India",
+    },
+    isFeatured: true,
+    href: "/publications/poems-of-india",
+  },
+
+  {
+    id: "pub-008",
+    slug: "indian-literature-translated",
+    title: "Indian Literature Translated",
+    subtitle: "Selected literary works from Indian languages",
+    author: "Sample Author",
+    language: "Malayalam",
+    category: "translation",
+    publishedYear: 2023,
+    coverImage: {
+      src: "/publications/indian-literature-translated.webp",
+      alt: "Cover of Indian Literature Translated",
+    },
+    isFeatured: true,
+    href: "/publications/indian-literature-translated",
+  },
+];
